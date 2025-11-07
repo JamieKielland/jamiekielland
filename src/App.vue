@@ -3,9 +3,21 @@
         <div class="w-full max-w-5xl border border-slate-200/70 rounded-2xl shadow-2xl p-6 md:p-10 flex flex-col gap-8">
             <div class="flex flex-col md:flex-row md:items-center gap-8">
                 <div class="flex-1 flex flex-col">
-                    <p class="inline-block border border-slate-500/40 px-3 py-1 rounded-full text-sm uppercase w-fit">
-                        Web Developer
-                    </p>
+                    <div>
+                        <p
+                            class="inline-block border border-slate-500/40 px-3 py-1 rounded-full text-sm uppercase w-fit mr-2">
+                            Web Developer
+                        </p>
+                        <p
+                            class="inline-block border border-slate-500/40 px-3 py-1 rounded-full text-sm uppercase w-fit mr-2">
+                            Photographer
+                        </p>
+                        <p
+                            class="inline-block border border-slate-500/40 px-3 py-1 rounded-full text-sm uppercase w-fit">
+                            UX
+                        </p>
+                    </div>
+
                     <h1 class="text-4xl md:text-5xl font-bold mt-6">
                         Jamie Kielland
                     </h1>
@@ -39,3 +51,8 @@
 <script setup lang="ts">
 import Logos from "./components/Logos.vue";
 </script>
+
+
+
+farmlyandelsapp@gmail.com
+isthatpooponyourhead1990
