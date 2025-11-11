@@ -29,8 +29,8 @@
                         launch their online presence with confidence.
                     </div>
                     <div class="mt-4 mb-2">If you want to do some work together just send me a mail!</div>
-                    <a href="mailto:jamiekielland@gmail.com">
-                        jamiekielland@gmail.com
+                    <a href="mailto:post@jamiekielland.com">
+                        post@jamiekielland.com
                     </a>
                 </div>
                 <div class="flex-1 flex justify-center md:justify-end">
